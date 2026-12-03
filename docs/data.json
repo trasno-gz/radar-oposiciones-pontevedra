@@ -1,7 +1,133 @@
 {
-  "actualizado": "02/12/2026 14:48",
-  "total": 178,
+  "actualizado": "03/12/2026 10:22",
+  "total": 192,
   "items": [
+    {
+      "id": "DOG-20261203-58450731",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento como funcionaria de carreira dunha administrativa por promoción interna.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL204-121126-0007_gl.html",
+      "etiqueta_destacada": "C1 · Administrativo"
+    },
+    {
+      "id": "BOPPO-2026-12-03-1596738",
+      "fecha": "2026-12-03",
+      "boletin": "BOPPO",
+      "organismo": "Administración Pública",
+      "titulo": "APROBACIÓN DA LISTA DEFINITIVA DE PERSOAS ADMITIDAS E EXCLUÍDAS, DESIGNACIÓN DO TRIBUNAL E LUGAR, DATA E HORA DE CELEBRACIÓN DO PRIMEIRO EXERCICIO DO PROCESO DE SELECCIÓN DUNHA PRAZA DE OFICIAL ADMINISTRATIVO/A (PERSOAL FUNCIONARIO DE CARREIRA)",
+      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/12/03/2026082780",
+      "etiqueta_destacada": "C1 · Administrativo"
+    },
+    {
+      "id": "DOG-20261203-21187768",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "IV. Oposicións e concursos",
+      "url": "https://www.xunta.gal/diario-oficial-galicia/mostrarContenido.do?paginaCompleta=false&idEstado=5&rutaRelativa=true&ruta=/2026/20261203/Secciones3_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-69390201",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento de persoal funcionario de carreira para unha praza de oficial electricista.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL204-121126-0006_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-4712374",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento como funcionario de carreira dun oficial condutor mecánico por promoción interna.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL204-121126-0002_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-53793130",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento como funcionario de carreira dun capataz de obras por promoción interna.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL204-121126-0004_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-11826257",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento como funcionario de carreira dun oficial de obras por promoción interna.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL204-121126-0001_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-30361306",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento de funcionario de carreira.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioG0477-121126-0001_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-14228954",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de convocatoria do proceso de selección dun/dunha funcionario/a de carreira como arquitecto/a técnico/a (oferta de emprego público de 2025).",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL146-061126-0001_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261203-72523293",
+      "fecha": "2026-12-03",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO de nomeamento de persoal funcionario de carreira para unha praza de oficial de policía.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261203/AnuncioL255-131126-0001_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "BOPPO-2026-12-03-8428961",
+      "fecha": "2026-12-03",
+      "boletin": "BOPPO",
+      "organismo": "Administración Pública",
+      "titulo": "CONVOCATORIA BOLSA DE EMPREGO TÉCNICO/A DE EDUCACIÓN INFANTIL",
+      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/12/03/2026082430",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "BOPPO-2026-12-03-55778215",
+      "fecha": "2026-12-03",
+      "boletin": "BOPPO",
+      "organismo": "Administración Pública",
+      "titulo": "CONVOCATORIA DO PROCESO SELECTIVO PARA A CONTRATACIÓN DE DESEMPREGADOS AO ABEIRO DO PROXECTO MAIS EMPREGA NOS CONCELLOS 2026",
+      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/12/03/2026082470",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "BOPPO-2026-12-03-57147167",
+      "fecha": "2026-12-03",
+      "boletin": "BOPPO",
+      "organismo": "Administración Pública",
+      "titulo": "CONTRATACIÓN DE PERSOAL LABORAL FIXO",
+      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/12/03/2026082469",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "BOPPO-2026-12-03-37779559",
+      "fecha": "2026-12-03",
+      "boletin": "BOPPO",
+      "organismo": "Administración Pública",
+      "titulo": "NOMEAMENTO FUNCIONARIO DE CARREIRA OFICIAL DE POLICÍA",
+      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/12/03/2026080600",
+      "etiqueta_destacada": ""
+    },
     {
       "id": "BOPPO-2026-12-02-70807751",
       "fecha": "2026-12-02",
