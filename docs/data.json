@@ -1,7 +1,16 @@
 {
-  "actualizado": "18/12/2026 17:47",
-  "total": 271,
+  "actualizado": "19/12/2026 13:35",
+  "total": 272,
   "items": [
+    {
+      "id": "BOE-BOE-A-2026-26600",
+      "fecha": "2026-12-19",
+      "boletin": "BOE",
+      "organismo": "Concello de Lama",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de A Lama (Pontevedra), referente a la convocatoria para proveer varias plazas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26600",
+      "etiqueta_destacada": ""
+    },
     {
       "id": "DOG-20261217-81039336",
       "fecha": "2026-12-17",
