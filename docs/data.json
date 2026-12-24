@@ -1,7 +1,34 @@
 {
-  "actualizado": "23/12/2026 19:13",
-  "total": 278,
+  "actualizado": "24/12/2026 15:07",
+  "total": 277,
   "items": [
+    {
+      "id": "DOG-20261224-43481603",
+      "fecha": "2026-12-24",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "IV. Oposicións e concursos",
+      "url": "https://www.xunta.gal/diario-oficial-galicia/mostrarContenido.do?paginaCompleta=false&idEstado=5&rutaRelativa=true&ruta=/2026/20261224/Secciones4_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261224-17320494",
+      "fecha": "2026-12-24",
+      "boletin": "DOG",
+      "organismo": "Xunta de Galicia",
+      "titulo": "ORDE do 15 de decembro de 2026 pola que se resolve a convocatoria pública para a provisión, polo sistema de libre designación, dun posto de traballo vacante nesta consellería, anunciada pola Orde do 5 de novembro de 2026 (código do posto IV.201.00.000.15770.003).",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261224/AnuncioG0765-171226-0002_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261224-52282749",
+      "fecha": "2026-12-24",
+      "boletin": "DOG",
+      "organismo": "Xunta de Galicia",
+      "titulo": "RESOLUCIÓN do 14 de decembro de 2026 pola que se lle dá publicidade á convocatoria do proceso selectivo para a cobertura temporal por persoal funcionario interino de tres postos reservados á escala de profesorado numerario de institutos politécnicos marítimo-pesqueiros dependentes desta consellería.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261224/AnuncioG0427-161226-0002_gl.html",
+      "etiqueta_destacada": ""
+    },
     {
       "id": "DOG-20261221-58172682",
       "fecha": "2026-12-21",
@@ -2466,42 +2493,6 @@
       "organismo": "Administración Pública",
       "titulo": "ANUNCIO do 5 de outubro de 2026, da Xerencia Municipal de Urbanismo, de trámite de información pública do convenio urbanístico de execución de planeamento, zona 4, praza de España, sobre as parcelas sitas na praza de España entre a rúa Puerto Rico (norte) e a avenida de Madrid (sur e oeste) (expediente 5354/401).",
       "url": "https://www.xunta.gal/dog/Publicados/2026/20261109/AnuncioL257-201026-0001_gl.html",
-      "etiqueta_destacada": ""
-    },
-    {
-      "id": "BOPPO-2026-11-08-51034266",
-      "fecha": "2026-11-08",
-      "boletin": "BOPPO",
-      "organismo": "Administración Pública",
-      "titulo": "RELACIÓN PROVISIONAL DE ASPIRANTES ADMITIDOS/AS E EXCLUÍDOS/AS E COMPOSICIÓN TRIBUNAL PROCESO SELECTIVO UNHA PRAZA DE OFICIAL CARPINTEIRO/A OEP DO ANO 2026 QUENDA LIBRE E DA RESOLUCIÓN DE CORRECCIÓN ERROS",
-      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/11/12/2026078487",
-      "etiqueta_destacada": ""
-    },
-    {
-      "id": "BOPPO-2026-11-08-91278557",
-      "fecha": "2026-11-08",
-      "boletin": "BOPPO",
-      "organismo": "Administración Pública",
-      "titulo": "RESOLUCIÓN DA ALCALDÍA DE APROBACIÓN DA LISTA DEFINITIVA DE ADMITIDOS NO PROCESO SELECTIVO DE UN OFICIAL DA POLICIA LOCAL POR PROMOCIÓN INTERNA. DESIGNACIÓN DO TRIBUNAL E DATA DAS PROBAS",
-      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/11/12/2026078388",
-      "etiqueta_destacada": ""
-    },
-    {
-      "id": "BOPPO-2026-11-08-68945117",
-      "fecha": "2026-11-08",
-      "boletin": "BOPPO",
-      "organismo": "Administración Pública",
-      "titulo": "CONVOCATORIA PROCESO SELECTIVO PARA CREAR UNHA BOLSA DE EMPREGO QUE PERMITA NOMEAMENTOS INTERINOS COMO TÉCNICOS DE XESTIÓN",
-      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/11/12/2026078410",
-      "etiqueta_destacada": ""
-    },
-    {
-      "id": "BOPPO-2026-11-08-62282908",
-      "fecha": "2026-11-08",
-      "boletin": "BOPPO",
-      "organismo": "Administración Pública",
-      "titulo": "CONVOCATORIA PROCESO SELECTIVO PARA CREAR UNHA BOLSA DE EMPREGO DE ARQUITECTO/A TÉCNICO/A",
-      "url": "https://boppo.depo.gal/web/boppo/detalle/-/boppo/2026/11/12/2026078426",
       "etiqueta_destacada": ""
     }
   ]
