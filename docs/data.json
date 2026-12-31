@@ -1,7 +1,43 @@
 {
-  "actualizado": "30/12/2026 19:49",
-  "total": 240,
+  "actualizado": "31/12/2026 15:45",
+  "total": 244,
   "items": [
+    {
+      "id": "DOG-20261231-51653163",
+      "fecha": "2026-12-31",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "IV. Oposicións e concursos",
+      "url": "https://www.xunta.gal/diario-oficial-galicia/mostrarContenido.do?paginaCompleta=false&idEstado=5&rutaRelativa=true&ruta=/2026/20261231/Secciones3_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261231-30109754",
+      "fecha": "2026-12-31",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO da convocatoria para cubrir, por persoal laboral fixo, unha praza de axente de emerxencias e protección civil.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioL158-091226-0001_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261231-83043195",
+      "fecha": "2026-12-31",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "ANUNCIO polo que se aproban as bases e a convocatoria para cubrir a praza de funcionario de carreira, subgrupo A1, técnico da Administración xeral, por promoción interna mediante concurso-oposición.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioL186-091226-0001_gl.html",
+      "etiqueta_destacada": ""
+    },
+    {
+      "id": "DOG-20261231-57910278",
+      "fecha": "2026-12-31",
+      "boletin": "DOG",
+      "organismo": "Administración Pública",
+      "titulo": "RESOLUCIÓN do 4 de decembro de 2026 pola que se procede a realizar convocatoria pública para cubrir dúas prazas de persoal laboral fixo, unha delas de remuda dentro de convenio colectivo.",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG1092-091226-0005_gl.html",
+      "etiqueta_destacada": ""
+    },
     {
       "id": "DOG-20261230-59716940",
       "fecha": "2026-12-30",
